@@ -1,0 +1,18 @@
+User-agent: *
+Disallow: /private
+Disallow: /vendor
+Disallow: /node_modules
+Disallow: /bower_components
+Disallow: /user-login
+Disallow: /registration
+Disallow: /wish-list
+Disallow: /checkout
+Disallow: /.git
+Disallow: /phpunit.xml
+Disallow: /.htaccess
+Disallow: /.env
+Allow: /public
+Allow: /blogs
+Allow: /api
+
+Sitemap: https://murupp.com/sitemap.xml
